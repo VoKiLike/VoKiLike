@@ -37,10 +37,10 @@ I like building clear interfaces, reliable systems, and educational tools that m
 
 | Frontend | Mobile | Backend & Tools |
 | --- | --- | --- |
-| HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS | Flutter, Dart, Android | Node.js, Python, FastAPI, PostgreSQL, Git, GitHub, VS Code, Figma |
+| HTML, CSS, JavaScript, TypeScript, React, Next.js, Svelte, SvelteKit, Vite, Tailwind CSS | Flutter, Dart, Android | Node.js, Python, FastAPI, PostgreSQL, Git, GitHub, VS Code, Figma |
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,flutter,dart,nodejs,python,fastapi,postgres,git,figma&amp;perline=6" alt="Иконки технологий">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,svelte,vite,tailwind,flutter,dart,nodejs,python,fastapi,postgres,git,figma&amp;perline=6" alt="Иконки технологий">
 </p>
 
 ## 📊 Активность на GitHub · GitHub activity
