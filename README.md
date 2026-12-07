@@ -1,36 +1,52 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="880" alt="Kir Volkov · Frontend · Flutter · AI Education · Digital Products · логотип Cubix Team">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-banner-static.webp">
+    <img src="./assets/profile-banner.webp" width="880" alt="Kir Volkov · Frontend · Flutter · AI Education · Digital Products · куб с логотипом QBiX Team">
+  </picture>
 </p>
 
-## Обо мне
+## 🧠 Обо мне · About me
 
-Я **Кирилл Волков**, разработчик и преподаватель IT и ИИ. Проектирую интерфейсы, делаю веб-приложения и мобильные продукты на Flutter. На занятиях со школьниками объясняю программирование и работу с ИИ через практику.
+> I create digital products where clean code meets thoughtful design.
 
-В дипломном проекте по информационной безопасности в БФУ им. И. Канта разрабатываю **«Контур кантианы»**. Платформа помогает университету сопоставлять предложения работодателей с действующей образовательной программой и решать, какие изменения внести.
+**Русский**
 
-## Избранные проекты
+Привет! Я **Кирилл Волков**, разработчик, преподаватель IT и ИИ, автор образовательных и продуктовых проектов. Мне близки фронтенд-разработка, приложения на Flutter, инструменты ИИ и продуманные интерфейсы. Разрабатываю сайты и приложения, а для школьников готовлю курсы, учебные материалы и практические занятия по программированию и ИИ.
 
-- **Cubix Team** — наш командный проект по разработке цифровых продуктов. Работаем над веб-сервисами, интерфейсами и мобильными приложениями, а также над инструментами для управления VPN-инфраструктурой.
-- **[QDone](https://github.com/VoKiLike/QDone-To-Do-List)** — планировщик задач на Flutter с календарём, напоминаниями и светлой и тёмной темами.
-- **[KvantEval](https://github.com/VoKiLike/kvanteval_app)** — приложение для оценки учебных проектов по критериям и анализа результатов.
-- **KvanQPT** — образовательное приложение с библиотекой учебных миссий для браузера и Windows.
-- **VPR Stars** и **«Лабиринт слов»** — учебные игры для подготовки к ВПР.
-- **«Артист»** — концепция сайта творческого коворкинга с галереей, аукционом и календарём бронирования.
+Мне нравится делать понятные интерфейсы, надёжные системы и учебные инструменты, которые объясняют сложное на практике.
 
-## Технологии
+**English**
 
-- **Веб:** TypeScript, React, Next.js, Tailwind CSS
-- **Мобильная разработка:** Flutter, Dart
-- **Серверная разработка и инструменты:** Node.js, Python, FastAPI, PostgreSQL, Git, Figma
+Hi, I’m **Kir Volkov**, a developer and educator who builds digital products and teaches programming and AI. I work on web interfaces and Flutter apps, explore practical uses of AI, and create courses, learning materials, and hands-on lessons for school students.
+
+I like building clear interfaces, reliable systems, and educational tools that make complex topics easier to learn.
+
+## 🚀 Проекты · Featured projects
+
+| Проект · Project | Описание · Description |
+| --- | --- |
+| **[QBiX Team](https://qbixteam.ru/)** | Наша команда разрабатывает сайты и приложения, обучает программированию и работе с ИИ и помогает с настройкой Wi-Fi.<br>Our team builds websites and apps, teaches programming and AI, and helps with Wi-Fi setup. |
+| **[QDone](https://github.com/VoKiLike/QDone-To-Do-List)** | Планировщик на Flutter с календарём, напоминаниями и светлой и тёмной темами.<br>A Flutter to-do app with a calendar, reminders, and light and dark themes. |
+| **[KvantEval](https://github.com/VoKiLike/kvanteval_app)** | Приложение для оценки учебных проектов по критериям и анализа результатов.<br>A tool for rubric-based assessment and analysis of student projects. |
+| **KvanQPT** | Учебные миссии и проектные задания для браузера и Windows.<br>A learning app with a library of missions and project tasks for web and Windows. |
+| **VPR Stars и «Лабиринт слов»** | Образовательные игры для подготовки к ВПР.<br>Educational games that help students prepare for Russia’s VPR school assessments. |
+| **«Артист» · Artist** | Концепция сайта творческого коворкинга с галереей, аукционом и календарём бронирования.<br>A website concept for a creative coworking space with a gallery, an auction, and a booking calendar. |
+| **[OpenCode on WSL](https://github.com/VoKiLike/WSL-OpenCode_Guid)** | Руководство по настройке OpenCode в WSL.<br>A guide to setting up OpenCode on WSL. |
+
+## 🛠 Технологии · Tech stack
+
+| Frontend | Mobile | Backend & Tools |
+| --- | --- | --- |
+| HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS | Flutter, Dart, Android | Node.js, Python, FastAPI, PostgreSQL, Git, GitHub, VS Code, Figma |
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,flutter,dart,nodejs,python,fastapi,postgres,git,figma&amp;perline=6" alt="Иконки технологий">
 </p>
 
-## Активность на GitHub
+## 📊 Активность на GitHub · GitHub activity
 
 <p align="center">
-  <img src="./github-metrics.svg" alt="GitHub Metrics и изометрический календарь вкладов" width="880">
+  <img src="./github-metrics.svg" alt="GitHub Metrics и изометрический календарь вкладов" width="600">
 </p>
 
 ### Contribution Snake
@@ -42,7 +58,7 @@
   </picture>
 </p>
 
-## Connect
+## 🤝 Контакты · Connect
 
 <p align="center">
   <a href="https://t.me/vokimind"><img src="https://img.shields.io/badge/Telegram-1675A5?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram — @vokimind"></a>
