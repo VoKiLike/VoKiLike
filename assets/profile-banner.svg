@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="270" viewBox="0 0 880 270" role="img" aria-labelledby="title description">
+  <title id="title">Kir Volkov</title>
+  <desc id="description">Frontend, Flutter, AI Education and Digital Products</desc>
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#111A30"/>
+      <stop offset="1" stop-color="#17122D"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#7758CD" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#7758CD" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" x2="100%">
+      <stop stop-color="#60E6D0"/>
+      <stop offset="1" stop-color="#BAA6FF"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#BCB0EB" stroke-opacity=".14"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="1" y="1" width="878" height="268" rx="23"/>
+    </clipPath>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .cube { animation: lift 3.2s ease-in-out; }
+        .tracer {
+          stroke-dasharray: .13 .87;
+          animation: trace 3.2s ease-in-out both;
+        }
+        @keyframes lift {
+          0%, 100% { transform: translateY(0); }
+          48% { transform: translateY(-8px); }
+        }
+        @keyframes trace {
+          0% { opacity: 0; stroke-dashoffset: .13; }
+          18%, 72% { opacity: 1; }
+          100% { opacity: 0; stroke-dashoffset: -.87; }
+        }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="880" height="270" fill="url(#background)"/>
+    <ellipse cx="695" cy="127" rx="244" ry="206" fill="url(#halo)"/>
+    <path d="M541 0h339v270H468z" fill="url(#grid)" opacity=".55"/>
+    <path d="M542 0 469 270" stroke="#BDAEFF" stroke-opacity=".15"/>
+    <rect x="52" y="44" width="66" height="4" rx="2" fill="url(#accent)"/>
+    <text x="49" y="128" fill="#F6F7FF" font-family="system-ui, Segoe UI, sans-serif" font-size="78" font-weight="750" letter-spacing="-3">Kir Volkov</text>
+    <g font-family="system-ui, Segoe UI, sans-serif" font-size="29" font-weight="500">
+      <text x="53" y="181" fill="#89EBDC">Frontend · Flutter</text>
+      <text x="53" y="219" fill="#DBD1FF">AI Education · Digital Products</text>
+    </g>
+    <g class="cube">
+      <path d="m689 53 89 51v63l-89 51-89-51v-63z" fill="#1C1D3D" stroke="url(#accent)" stroke-width="2"/>
+      <path d="m689 53 89 51-89 51-89-51z" fill="#554888" fill-opacity=".4"/>
+      <path d="m689 155 89-51v63l-89 51z" fill="#7360B5" fill-opacity=".25"/>
+      <path d="m600 104 89 51 89-51m-89 51v63" fill="none" stroke="url(#accent)" stroke-width="2"/>
+      <path d="m644 79 90 51v62m-90 0v-62l90-51m-134 57 89 51 89-51" fill="none" stroke="#C1B5F8" stroke-opacity=".25"/>
+      <path class="tracer" d="m689 53 89 51v63l-89 51-89-51v-63z" pathLength="1" fill="none" stroke="#F0FFFC" stroke-width="3" stroke-linecap="round" opacity="0"/>
+      <circle cx="689" cy="155" r="4" fill="#E0FFF9"/>
+    </g>
+    <circle cx="800" cy="76" r="3" fill="#BAA6FF"/>
+    <circle cx="571" cy="191" r="2" fill="#60E6D0"/>
+  </g>
+  <rect x="1" y="1" width="878" height="268" rx="23" fill="none" stroke="#746296" stroke-opacity=".7"/>
+</svg>
