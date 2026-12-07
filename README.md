@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="880" alt="Kir Volkov · Frontend · Flutter · AI Education · Digital Products">
+  <img src="./assets/profile-banner.svg" width="880" alt="Kir Volkov · Frontend · Flutter · AI Education · Digital Products · логотип Cubix Team">
 </p>
 
 ## Обо мне
@@ -22,6 +22,25 @@
 - **Веб:** TypeScript, React, Next.js, Tailwind CSS
 - **Мобильная разработка:** Flutter, Dart
 - **Серверная разработка и инструменты:** Node.js, Python, FastAPI, PostgreSQL, Git, Figma
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,flutter,dart,nodejs,python,fastapi,postgres,git,figma&amp;perline=6" alt="Иконки технологий">
+</p>
+
+## Активность на GitHub
+
+<p align="center">
+  <img src="./github-metrics.svg" alt="GitHub Metrics и изометрический календарь вкладов" width="880">
+</p>
+
+### Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VoKiLike/VoKiLike/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/VoKiLike/VoKiLike/output/github-snake.svg" alt="Анимированная змейка по календарю вкладов GitHub" width="880">
+  </picture>
+</p>
 
 ## Connect
 
