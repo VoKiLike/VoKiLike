@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-banner-static.webp">
-    <img src="./assets/profile-banner.webp" width="880" alt="Kir Volkov · Frontend · Flutter · AI Education · Digital Products · куб с логотипом QBiX Team">
+    <img src="./assets/profile-banner-smooth.webp" width="880" alt="Kir Volkov · Frontend · Flutter · AI Education · Digital Products · куб с логотипом QBiX Team">
   </picture>
 </p>
 
