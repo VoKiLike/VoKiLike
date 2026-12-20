@@ -23,17 +23,10 @@ I like building clear interfaces, reliable systems, and educational tools that m
 
 ## 🚀 Проекты · Featured projects
 
-### ⭐ [Q9](https://github.com/VoKiLike/q9) · QBiX Team
-
-Локальный ИИ-помощник русского ввода для Windows 10 и 11. Исправляет опечатки, предлагает продолжение слов и помогает с пунктуацией. Работает офлайн на компактных нейросетевых моделях, включая Strikh-1 (Штрих-1).
-
-Local AI-powered Russian typing assistant for Windows 10 and 11. Provides offline autocorrect, word completion and punctuation assistance using compact neural models, including Strikh-1.
-
-**Rust · C# · WPF · Local AI** · [Скачать / Download](https://github.com/VoKiLike/q9/releases)
-
 | Проект · Project | Описание · Description |
 | --- | --- |
 | **[QBiX Team](https://qbixteam.ru/)** | Наша команда разрабатывает сайты и приложения, обучает программированию и работе с ИИ и помогает с настройкой Wi-Fi.<br>Our team builds websites and apps, teaches programming and AI, and helps with Wi-Fi setup. |
+| **[Q9](https://github.com/VoKiLike/q9)** | Локальный ИИ-помощник русского ввода для Windows с автокоррекцией, дополнением слов и исправлением пунктуации.<br>An offline AI typing assistant for Windows with Russian autocorrect, word completion and punctuation assistance. |
 | **[QDone](https://github.com/VoKiLike/QDone-To-Do-List)** | Планировщик на Flutter с календарём, напоминаниями и светлой и тёмной темами.<br>A Flutter to-do app with a calendar, reminders, and light and dark themes. |
 | **[KvantEval](https://github.com/VoKiLike/kvanteval_app)** | Приложение для оценки учебных проектов по критериям и анализа результатов.<br>A tool for rubric-based assessment and analysis of student projects. |
 | **KvanQPT** | Учебные миссии и проектные задания для браузера и Windows.<br>A learning app with a library of missions and project tasks for web and Windows. |
