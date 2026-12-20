@@ -23,6 +23,14 @@ I like building clear interfaces, reliable systems, and educational tools that m
 
 ## 🚀 Проекты · Featured projects
 
+### ⭐ [Q9](https://github.com/VoKiLike/q9) · QBiX Team
+
+Локальный ИИ-помощник русского ввода для Windows 10 и 11. Исправляет опечатки, предлагает продолжение слов и помогает с пунктуацией. Работает офлайн на компактных нейросетевых моделях, включая Strikh-1 (Штрих-1).
+
+Local AI-powered Russian typing assistant for Windows 10 and 11. Provides offline autocorrect, word completion and punctuation assistance using compact neural models, including Strikh-1.
+
+**Rust · C# · WPF · Local AI** · [Скачать / Download](https://github.com/VoKiLike/q9/releases)
+
 | Проект · Project | Описание · Description |
 | --- | --- |
 | **[QBiX Team](https://qbixteam.ru/)** | Наша команда разрабатывает сайты и приложения, обучает программированию и работе с ИИ и помогает с настройкой Wi-Fi.<br>Our team builds websites and apps, teaches programming and AI, and helps with Wi-Fi setup. |
